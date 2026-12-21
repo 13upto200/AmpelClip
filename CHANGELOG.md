@@ -5,6 +5,20 @@ Format basiert auf [Keep a Changelog](https://keepachangelog.com/de/1.1.0/).
 
 ## [Unreleased]
 
+### Geändert / Changed (2026-12-21 - GitHub-Sync & Hygiene)
+
+- **Privacy & `.gitignore`:** `MARKETING-LOG.txt` aus dem Git-Tracking entfernt (`git rm --cached`, lokal erhalten) und in `.gitignore` aufgenommen; `.gitignore` um Host-Konfliktdateien (`*-ASUS-GEI*`, `*.sync-conflict-*`), Test-/Lint-Caches (`.pytest_temp/`, `.ruff_cache/`, `node_modules/`), `REPO.pointer.json`, `*.guard` sowie Agenten-Verzeichnisse gehärtet.
+- **Paket- & Testkonfiguration (`pyproject.toml`):** Auf PEP 639 umgestellt (`license = "MIT"`, `license-files`, redundanten OSI-Classifier entfernt), `[tool.setuptools]` `py-modules` gegen Flat-Layout-Kollisionen ergänzt, Python-3.13-Classifier ergänzt, `asyncio_default_fixture_loop_scope = "function"` und `norecursedirs` gesetzt (ohne relatives `--basetemp`), URLs auf `13upto200/AmpelClip` bzw. `open-bricks/.github` aktualisiert und `"Marketing Log"`-Link entfernt (Version `1.2.0` unverändert).
+- **Dokumentation & Links (`README.md`, `README_de.md`, `llms.txt`, `CONTRIBUTING.md`):** Test-Badges auf gemessene `119` Pytest-Tests (+ `52` Web-Companion-Node-Tests) aktualisiert, HTTP-404-Links (`open-bricks/open-bricks`, `file-bricks/FolderHome`, `file-bricks/TagFlow`) auf live erreichbare öffentliche Repos (`open-bricks/.github`, `13upto200/ExplorerPro`, `13upto200/ProFiler`, `13upto200/ProSync`) umgestellt und `Last-checked` auf `2026-12-21` gesetzt.
+- **Vertragstests (`tests/test_metadata.py`, `tests/test_documentation_status.py`):** `test_marketing_log_is_ignored_and_not_tracked()` und `test_pyproject_pep639_no_osi_classifier()` ergänzt; Doku-Status-Prüfung auf `13upto200/AmpelClip` und `2026-12-21` synchronisiert.
+
+### Behoben / Fixed (2026-10-31 - Bugsweep Iteration 1)
+
+- **I18N / CLI-Stream-Encoding (`manage_translations.py`):**
+  - UTF-8 Stream-Reconfiguration (`sys.stdout.reconfigure`, `sys.stderr.reconfigure`) für Windows-CLI- und Subprocess-Läufe integriert.
+  - Behebt reproduzierbaren `UnicodeDecodeError` in erfassenden Subprocess-Readern (`subprocess.run(..., encoding='utf-8')`) auf Windows-Standard-Codepages (`cp1252`), der bei deutschen Konsolen- und Logausgaben (`Übersetzungskatalog...`, `Ungültiger...`, `Übersetzungen`) zu `None`-Streams und `TypeError` in `test_translation_save_safety.py` führte.
+  - Neuer hermetischer Regressionstest in `tests/test_bugsweep_cli_encoding_utf8.py` (2 Tests) verifiziert UTF-8-Ausgabe für `stdout` und `stderr` unter Windows.
+
 ### Behoben / Fixed (2026-10-01)
 
 - Konfiguration, Profile und Textlisten werden vollständig in eigene temporäre

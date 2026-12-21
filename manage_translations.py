@@ -8,11 +8,23 @@ Verwendung:
 """
 
 import json
-import re
-import os
-import sys
 import logging
+import os
+import re
+import sys
 from pathlib import Path
+
+# UTF-8 Encoding auf Windows CLI/Subprocess-Streams erzwingen
+if hasattr(sys.stdout, "reconfigure"):
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except (OSError, ValueError, AttributeError):
+        pass
+if hasattr(sys.stderr, "reconfigure"):
+    try:
+        sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+    except (OSError, ValueError, AttributeError):
+        pass
 
 from file_storage import write_text_atomic
 
@@ -80,7 +92,11 @@ def manage_translations(source_dir="."):
             with open(trans_file, "r", encoding="utf-8") as f:
                 translations = json.load(f)
         except (json.JSONDecodeError, OSError, UnicodeError) as error:
-            logging.error("Übersetzungskatalog konnte nicht gelesen werden; Datei bleibt erhalten: %s", error)
+            logging.error(
+                "Übersetzungskatalog konnte nicht gelesen werden; "
+                "Datei bleibt erhalten: %s",
+                error,
+            )
             return False
     else:
         translations = {}
@@ -101,7 +117,8 @@ def manage_translations(source_dir="."):
 
     try:
         os.makedirs(os.path.dirname(trans_file), exist_ok=True)
-        write_text_atomic(Path(trans_file), json.dumps(translations, indent=2, ensure_ascii=False))
+        payload = json.dumps(translations, indent=2, ensure_ascii=False)
+        write_text_atomic(Path(trans_file), payload)
     except (OSError, UnicodeError) as error:
         logging.error("Übersetzungskatalog konnte nicht gespeichert werden: %s", error)
         return False

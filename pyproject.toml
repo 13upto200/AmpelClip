@@ -10,16 +10,17 @@ readme = "README.md"
 authors = [
     { name = "file-bricks Team" }
 ]
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_LICENSES.txt"]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Intended Audience :: End Users/Desktop",
-    "License :: OSI Approved :: MIT License",
     "Operating System :: Microsoft :: Windows",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
     "Topic :: Security",
     "Topic :: Utilities"
 ]
@@ -42,20 +43,24 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/file-bricks/AmpelClip#readme"
-Documentation = "https://github.com/file-bricks/AmpelClip/blob/master/llms.txt"
-Repository = "https://github.com/file-bricks/AmpelClip.git"
-Issues = "https://github.com/file-bricks/AmpelClip/issues"
-Changelog = "https://github.com/file-bricks/AmpelClip/blob/master/CHANGELOG.md"
-Security = "https://github.com/file-bricks/AmpelClip/blob/master/SECURITY.md"
-"Third-Party Licenses" = "https://github.com/file-bricks/AmpelClip/blob/master/THIRD_PARTY_LICENSES.txt"
-"Marketing Log" = "https://github.com/file-bricks/AmpelClip/blob/master/MARKETING-LOG.txt"
-"Parent Organization" = "https://github.com/file-bricks"
-"Umbrella Ecosystem" = "https://github.com/open-bricks"
-"LLM Ready" = "https://github.com/file-bricks/AmpelClip/blob/master/llms.txt"
+Homepage = "https://github.com/13upto200/AmpelClip#readme"
+Documentation = "https://github.com/13upto200/AmpelClip/blob/master/llms.txt"
+Repository = "https://github.com/13upto200/AmpelClip.git"
+Issues = "https://github.com/13upto200/AmpelClip/issues"
+Changelog = "https://github.com/13upto200/AmpelClip/blob/master/CHANGELOG.md"
+Security = "https://github.com/13upto200/AmpelClip/blob/master/SECURITY.md"
+"Third-Party Licenses" = "https://github.com/13upto200/AmpelClip/blob/master/THIRD_PARTY_LICENSES.txt"
+"Parent Organization" = "https://github.com/13upto200"
+"Umbrella Ecosystem" = "https://github.com/open-bricks/.github"
+"LLM Ready" = "https://github.com/13upto200/AmpelClip/blob/master/llms.txt"
+
+[tool.setuptools]
+py-modules = ["Ampel6", "file_storage", "manage_translations", "translator"]
 
 [tool.pytest.ini_options]
 minversion = "7.0"
 addopts = "-ra -q"
 testpaths = ["tests"]
 pythonpath = ["."]
+asyncio_default_fixture_loop_scope = "function"
+norecursedirs = [".pytest_temp", ".pytest_tmp", ".venv", "venv", "build", "dist", "node_modules"]

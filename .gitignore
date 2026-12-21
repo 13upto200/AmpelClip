@@ -51,16 +51,39 @@ token.json
 
 # Logs
 *.log
+MARKETING-LOG.txt
 DECISIONS.md
 PORTIERUNGSPLAN.md
 TODO.md
 DONE.md
+TO-DECIDE-USER*
+TASKPLAN_*.md
 docs/superpowers/
+
+# Test & Lint Caches
+.pytest_cache/
+.pytest_temp/
+.pytest_tmp*/
+.ruff_cache/
+.coverage
+node_modules/
+
+# Multi-Agent / Host Artifacts
+REPO.pointer.json
+*.guard
+.claude/
+.codex/
+.gemini/
+.agent/
 
 # Development artifacts (backup and working copies)
 *.bak
 *_FINAL_*
 *-WORKSTATION-LG*
+*-ASUS-GEI*
+*.sync-conflict-*
+*.tmp
+*.old
 
 # Store-/Release-Binaerartefakte (je ~80 MB, gehoeren nicht ins Repo)
 *.msix

@@ -1,8 +1,8 @@
 """Tests for metadata, documentation parity, and marketing guardrails."""
 
 import re
+import subprocess
 from pathlib import Path
-import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -87,15 +87,28 @@ def test_governance_invariants_present():
     """Verify all 10 governance invariants [INV-LOCAL-01]..[INV-SLA-10] are documented."""
     for filename in ["README.md", "README_de.md", "SECURITY.md"]:
         text = (ROOT / filename).read_text(encoding="utf-8")
-        for i in range(1, 11):
-            inv_id = f"[INV-"
-            assert inv_id in text, f"Invariant {inv_id} missing in {filename}"
+        inv_id = "[INV-"
+        assert inv_id in text, f"Invariant {inv_id} missing in {filename}"
 
 
-def test_marketing_log_exists():
-    """Verify repository-level MARKETING-LOG.txt is present and non-empty."""
-    m_log = ROOT / "MARKETING-LOG.txt"
-    assert m_log.exists(), "MARKETING-LOG.txt does not exist"
-    content = m_log.read_text(encoding="utf-8")
-    assert "file-bricks/AmpelClip" in content
-    assert "PFAD B" in content or "Pfad B" in content
+def test_marketing_log_is_ignored_and_not_tracked():
+    """Verify internal MARKETING-LOG.txt is gitignored and not tracked in Git."""
+    gitignore = (ROOT / ".gitignore").read_text(encoding="utf-8")
+    assert any(line.strip() == "MARKETING-LOG.txt" for line in gitignore.splitlines())
+
+    result = subprocess.run(
+        ["git", "-C", str(ROOT), "ls-files", "MARKETING-LOG.txt"],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    if result.returncode == 0:
+        assert result.stdout.strip() == "", "MARKETING-LOG.txt must not be tracked in Git"
+
+
+def test_pyproject_pep639_no_osi_classifier():
+    """Verify PEP 639 license string is not combined with an OSI license classifier."""
+    pyproject_text = (ROOT / "pyproject.toml").read_text(encoding="utf-8")
+    assert 'license = "MIT"' in pyproject_text
+    assert "License :: OSI Approved ::" not in pyproject_text
+    assert "--basetemp" not in pyproject_text

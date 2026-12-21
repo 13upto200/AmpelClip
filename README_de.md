@@ -8,12 +8,12 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
 [![Plattform: Windows](https://img.shields.io/badge/Plattform-Windows-lightgrey.svg)]()
 [![Offline-first](https://img.shields.io/badge/offline--first-ja-brightgreen.svg)]()
-[![Tests: 79 bestanden](https://img.shields.io/badge/tests-79%20bestanden%20%7C%20100%25-brightgreen.svg)]()
+[![Tests: 119 bestanden](https://img.shields.io/badge/tests-119%20bestanden%20%7C%20100%25-brightgreen.svg)]()
 [![Modus: RunAsInvoker](https://img.shields.io/badge/sicherheit-RunAsInvoker-brightgreen.svg)]()
 [![Sicherheits-SLA: 48h](https://img.shields.io/badge/sicherheits--SLA-48h%20Reaktionszeit-blue.svg)](SECURITY.md)
 [![Keine Datenweitergabe](https://img.shields.io/badge/telemetrie-keine%20weitergabe-success.svg)]()
-[![Ökosystem: file-bricks](https://img.shields.io/badge/%C3%96kosystem-file--bricks-blueviolet.svg)](https://github.com/file-bricks)
-[![Dachverband: open-bricks](https://img.shields.io/badge/dachverband-open--bricks-indigo.svg)](https://github.com/open-bricks)
+[![Ökosystem: 13upto200](https://img.shields.io/badge/%C3%96kosystem-13upto200-blueviolet.svg)](https://github.com/13upto200)
+[![Dachverband: open-bricks](https://img.shields.io/badge/dachverband-open--bricks-indigo.svg)](https://github.com/open-bricks/.github)
 [![LLM-bereit](https://img.shields.io/badge/llms.txt-bereit-blue.svg)](llms.txt)
 
 > Lokaler Zwischenablage-Datenschutzwächter — Ampel-Workflow zum Erkennen und Anonymisieren sensibler Texte vor dem Einfügen.
@@ -201,7 +201,7 @@ Voraussetzungen:
 - Microsoft Windows 10 / 11
 
 ```bash
-git clone https://github.com/file-bricks/AmpelClip.git
+git clone https://github.com/13upto200/AmpelClip.git
 cd AmpelClip
 pip install -r requirements.txt
 python Ampel6.py
@@ -324,10 +324,10 @@ AmpelClip ist fester Bestandteil der `file-bricks` Werkzeugfamilie für lokale D
 
 | Repository | Zweck | Zusammenspiel mit AmpelClip |
 |---|---|---|
-| [file-bricks/ProSync](https://github.com/file-bricks/ProSync) | Bidirektionale Dateisynchronisation & Ordnerspiegelung | Gleicht Redaktionslisten und bereinigte Profile zwischen Arbeitsplätzen ab |
-| [file-bricks/FolderHome](https://github.com/file-bricks/FolderHome) | Visueller Ordner-Starter & Workspace-Manager | Schnellstartleiste und Statusanzeige für file-bricks Desktop-Werkzeuge |
-| [file-bricks/TagFlow](https://github.com/file-bricks/TagFlow) | Schlagwortbasierte Dateiverwaltung & Verschlagwortung | Organisiert anonymisierte Exportdokumente und Prüfprotokolle |
-| [open-bricks/open-bricks](https://github.com/open-bricks/open-bricks) | Dachverband & Open-Source-Governance | Gemeinsame Standards für Lizenzierung, Sicherheit und UI-Gestaltung |
+| [13upto200/ProSync](https://github.com/13upto200/ProSync) | Bidirektionale Dateisynchronisation & Ordnerspiegelung | Gleicht Redaktionslisten und bereinigte Profile zwischen Arbeitsplätzen ab |
+| [13upto200/ExplorerPro](https://github.com/13upto200/ExplorerPro) | Lokaler Dual-Pane-Dateimanager & Workspace-Werkzeug | Begleitendes Desktop-Werkzeug für lokale Dateiarbeitsabläufe |
+| [13upto200/ProFiler](https://github.com/13upto200/ProFiler) | Schlagwortbasierte Dateiverwaltung & Ablage | Organisiert anonymisierte Exportdokumente und lokale Archive |
+| [open-bricks/.github](https://github.com/open-bricks/.github) | Dachverband & Open-Source-Governance | Gemeinsame Standards für Lizenzierung, Sicherheit und UI-Gestaltung |
 
 ---
 
