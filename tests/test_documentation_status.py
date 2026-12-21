@@ -2,7 +2,6 @@
 
 from pathlib import Path
 
-
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -13,7 +12,7 @@ def _read(relative_path: str) -> str:
 def test_contributing_uses_canonical_repository_and_current_checks():
     text = _read("CONTRIBUTING.md")
 
-    assert "https://github.com/file-bricks/AmpelClip.git" in text
+    assert "https://github.com/13upto200/AmpelClip.git" in text
     assert "lukisch/AmpelClip" not in text
     assert "python -m pytest -q" in text
     assert "npm test" in text
@@ -45,7 +44,7 @@ def test_llms_and_store_notes_distinguish_presence_from_release_evidence():
     llms = _read("llms.txt")
     store = _read("releases/windowsstore/WINDOWS_STORE_PREP.md")
 
-    assert "Last-checked: 2026-09-05" in llms
+    assert "Last-checked: 2026-12-21" in llms
     assert "No signing, WACK acceptance" in llms
     assert "NotSigned" in store
     assert "Freigabe dieses Dirty Slice" in store

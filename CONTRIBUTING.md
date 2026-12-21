@@ -28,7 +28,7 @@ Vielen Dank für Ihr Interesse, zu diesem Projekt beizutragen!
 ### Erste Schritte
 
 ```bash
-git clone https://github.com/file-bricks/AmpelClip.git
+git clone https://github.com/13upto200/AmpelClip.git
 cd AmpelClip
 python -m pip install -r requirements.txt
 python -m pytest -q
@@ -68,7 +68,7 @@ Thank you for your interest in contributing to this project!
 ### Getting Started
 
 ```bash
-git clone https://github.com/file-bricks/AmpelClip.git
+git clone https://github.com/13upto200/AmpelClip.git
 cd AmpelClip
 python -m pip install -r requirements.txt
 python -m pytest -q

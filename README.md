@@ -8,12 +8,12 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
 [![Platform: Windows](https://img.shields.io/badge/platform-Windows-lightgrey.svg)]()
 [![Offline-first](https://img.shields.io/badge/offline--first-yes-brightgreen.svg)]()
-[![Tests: 79 passed](https://img.shields.io/badge/tests-79%20passed%20%7C%20100%25-brightgreen.svg)]()
+[![Tests: 119 passed](https://img.shields.io/badge/tests-119%20passed%20%7C%20100%25-brightgreen.svg)]()
 [![Mode: RunAsInvoker](https://img.shields.io/badge/security-RunAsInvoker-brightgreen.svg)]()
 [![SLA: 48h Response](https://img.shields.io/badge/security%20SLA-48h%20Response-blue.svg)](SECURITY.md)
 [![Zero Egress](https://img.shields.io/badge/telemetry-zero%20egress-success.svg)]()
-[![Ecosystem: file-bricks](https://img.shields.io/badge/ecosystem-file--bricks-blueviolet.svg)](https://github.com/file-bricks)
-[![Umbrella: open-bricks](https://img.shields.io/badge/umbrella-open--bricks-indigo.svg)](https://github.com/open-bricks)
+[![Ecosystem: 13upto200](https://img.shields.io/badge/ecosystem-13upto200-blueviolet.svg)](https://github.com/13upto200)
+[![Umbrella: open-bricks](https://img.shields.io/badge/umbrella-open--bricks-indigo.svg)](https://github.com/open-bricks/.github)
 [![LLM Ready](https://img.shields.io/badge/llms.txt-ready-blue.svg)](llms.txt)
 
 > Local-first clipboard privacy guard — traffic-light workflow to detect and anonymize sensitive text before you paste it.
@@ -201,7 +201,7 @@ Requirements:
 - Microsoft Windows 10 / 11
 
 ```bash
-git clone https://github.com/file-bricks/AmpelClip.git
+git clone https://github.com/13upto200/AmpelClip.git
 cd AmpelClip
 pip install -r requirements.txt
 python Ampel6.py
@@ -321,10 +321,10 @@ AmpelClip is an integral component of the `file-bricks` local-first desktop prod
 
 | Repository | Purpose | Integration with AmpelClip |
 |---|---|---|
-| [file-bricks/ProSync](https://github.com/file-bricks/ProSync) | Real-time bidirectional file sync & folder pairing | Synchronizes redaction wordlists and profiles across workstations |
-| [file-bricks/FolderHome](https://github.com/file-bricks/FolderHome) | Visual folder launcher and workspace manager | Quick-launch launcher and status dashboard for file-bricks desktop apps |
-| [file-bricks/TagFlow](https://github.com/file-bricks/TagFlow) | Metadata-driven file tagging and classification | Tags sanitized output documents and audit logs |
-| [open-bricks/open-bricks](https://github.com/open-bricks/open-bricks) | Architectural umbrella & open-source governance | Common security standards, licensing policy, and design language |
+| [13upto200/ProSync](https://github.com/13upto200/ProSync) | Real-time bidirectional file sync & folder pairing | Synchronizes redaction wordlists and profiles across workstations |
+| [13upto200/ExplorerPro](https://github.com/13upto200/ExplorerPro) | Local-first dual-pane file explorer & workspace manager | Companion desktop file manager for local productivity workflows |
+| [13upto200/ProFiler](https://github.com/13upto200/ProFiler) | Metadata-driven file organization & classification | Organizes sanitized output documents and local archives |
+| [open-bricks/.github](https://github.com/open-bricks/.github) | Architectural umbrella & open-source governance | Common security standards, licensing policy, and design language |
 
 ---
 
