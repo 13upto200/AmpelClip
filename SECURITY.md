@@ -1,5 +1,9 @@
 # Security Policy
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 ## Supported Versions
 
 | Version | Supported | Security Maintenance |
@@ -15,9 +19,7 @@ If you discover a potential security vulnerability in AmpelClip, please report i
 1. **Do NOT open a public issue** on GitHub.
 2. **Use GitHub's [Private Vulnerability Reporting](../../security/advisories/new)** (preferred).
 3. **Alternative Direct Email Contact**:
-   - `security@open-bricks.org`
-   - `security@file-bricks.org`
-   - `lukas@open-bricks.org`
+   - `kontakt@lukas-geiger-ai.de`
 
 ### Information to Include
 
