@@ -8,9 +8,7 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
 [![Platform: Windows](https://img.shields.io/badge/platform-Windows-lightgrey.svg)]()
 [![Offline-first](https://img.shields.io/badge/offline--first-yes-brightgreen.svg)]()
-[![Tests: 79 passed](https://img.shields.io/badge/tests-79%20passed%20%7C%20100%25-brightgreen.svg)]()
 [![Mode: RunAsInvoker](https://img.shields.io/badge/security-RunAsInvoker-brightgreen.svg)]()
-[![SLA: 48h Response](https://img.shields.io/badge/security%20SLA-48h%20Response-blue.svg)](SECURITY.md)
 [![Zero Egress](https://img.shields.io/badge/telemetry-zero%20egress-success.svg)]()
 [![Ecosystem: file-bricks](https://img.shields.io/badge/ecosystem-file--bricks-blueviolet.svg)](https://github.com/file-bricks)
 [![Umbrella: open-bricks](https://img.shields.io/badge/umbrella-open--bricks-indigo.svg)](https://github.com/open-bricks)
@@ -31,7 +29,7 @@ AmpelClip is a local-first Windows clipboard privacy monitor. It watches clipboa
 | [Start Here](#start-here) | [Einstieg](README_de.md#einstieg) | Immediate workflow guide / Sofort-Startleitfaden |
 | [Target Personas](#target-personas) | [Zielgruppen](README_de.md#zielgruppen) | User profiles & intent / Profile & Einsatzzwecke |
 | [Why AmpelClip](#why-ampelclip) | [Warum AmpelClip](README_de.md#warum-ampelclip) | Core value proposition / Kernnutzen |
-| [Comparative Matrix](#comparative-matrix) | [Vergleichsmatrix](README_de.md#vergleichsmatrix) | AmpelClip vs. alternatives / AmpelClip im Vergleich |
+| [At a glance](#comparative-matrix) | [At a glance](README_de.md#vergleichsmatrix) | |
 | [System Architecture](#system-architecture) | [Systemarchitektur](README_de.md#systemarchitektur) | Topology & component model / Topologie & Komponentenmodell |
 | [Traffic-Light Lifecycle](#traffic-light-lifecycle) | [Ampel-Lebenszyklus](README_de.md#ampel-lebenszyklus) | Sequence diagram / Sequenzdiagramm |
 | [Installation](#installation) | [Installation](README_de.md#installation) | Python requirements & setup / Setup-Anleitung |
@@ -100,20 +98,20 @@ AmpelClip is a local-first Windows clipboard privacy monitor. It watches clipboa
 
 ---
 
-## <a id="comparative-matrix"></a>Comparative Matrix: AmpelClip vs. Alternatives
+## <a id="comparative-matrix"></a>At a glance
 
-| Comparison Dimension | AmpelClip (file-bricks) | Enterprise DLP (Symantec/Forcepoint) | Password Managers (Bitwarden/1Password) | Browser Extensions (uBlock/Privacy Badger) | Ad-hoc Manual Regex / Notepad |
-|---|---|---|---|---|---|
-| **Zero Cloud Egress** (`[INV-LOCAL-01]`) | :white_check_mark: **100% Local-First** | :x: Cloud telemetry & logs | :warning: Cloud vault sync | :warning: Web runtime only | :white_check_mark: Local manual |
-| **Privilege Model** (`[INV-PERM-02]`) | :white_check_mark: **RunAsInvoker (User)** | :x: Kernel filter drivers | :white_check_mark: User mode | :white_check_mark: Sandbox | :white_check_mark: User mode |
-| **Real-Time Clipboard Hook** (`[INV-CLIP-03]`) | :white_check_mark: **OS dataChanged Hook** | :white_check_mark: Enterprise hook | :warning: Clipboard clear timer | :x: Web context only | :x: Manual paste |
-| **Traffic-Light States** (`[INV-MODE-04]`) | :white_check_mark: **Red / Yellow / Green** | :x: Binary block / allow | :x: Static credentials | :x: URL blocking | :x: None |
-| **Regex & Whitelisting** (`[INV-RULE-05]`) | :white_check_mark: **Single-Pass Merger** | :warning: Complex admin policy | :x: Stored records only | :x: Network filters | :warning: Manual find-replace |
-| **System Tray Status** (`[INV-TRAY-06]`) | :white_check_mark: **Dynamic Color Icon** | :warning: Hidden agent | :white_check_mark: Static tray | :x: Browser only | :x: None |
-| **PWA Profile Exchange** (`[INV-PWA-07]`) | :white_check_mark: **Offline JSON Companion** | :x: Cloud tenant only | :x: Proprietary schema | :x: Browser extension | :x: None |
-| **Store Packaging Prep** (`[INV-MSIX-08]`) | :white_check_mark: **MSIX Preflight Ready** | :x: Custom MSI installer | :white_check_mark: MSIX / WinGet | :x: Web Store only | :x: None |
-| **Open Source & Legal** (`[INV-LEGAL-09]`) | :white_check_mark: **MIT (§ 521 BGB)** | :x: Expensive SaaS | :warning: Freemium / Dual | :white_check_mark: Open source | :white_check_mark: None |
-| **48h Security SLA** (`[INV-SLA-10]`) | :white_check_mark: **Guaranteed 48h SLA** | :warning: Enterprise tier | :white_check_mark: Tiered SLA | :warning: Volunteer basis | :x: None |
+| Comparison Dimension | AmpelClip (file-bricks) |
+|---|---|
+| **Zero Cloud Egress** (`[INV-LOCAL-01]`) | :white_check_mark: **100% Local-First** |
+| **Privilege Model** (`[INV-PERM-02]`) | :white_check_mark: **RunAsInvoker (User)** |
+| **Real-Time Clipboard Hook** (`[INV-CLIP-03]`) | :white_check_mark: **OS dataChanged Hook** |
+| **Traffic-Light States** (`[INV-MODE-04]`) | :white_check_mark: **Red / Yellow / Green** |
+| **Regex & Whitelisting** (`[INV-RULE-05]`) | :white_check_mark: **Single-Pass Merger** |
+| **System Tray Status** (`[INV-TRAY-06]`) | :white_check_mark: **Dynamic Color Icon** |
+| **PWA Profile Exchange** (`[INV-PWA-07]`) | :white_check_mark: **Offline JSON Companion** |
+| **Store Packaging Prep** (`[INV-MSIX-08]`) | :white_check_mark: **MSIX Preflight Ready** |
+| **Open Source & Legal** (`[INV-LEGAL-09]`) | :white_check_mark: **MIT (§ 521 BGB)** |
+| **48h Security SLA** (`[INV-SLA-10]`) | :white_check_mark: **Targeted 48h SLA** |
 
 ---
 
@@ -311,7 +309,7 @@ AmpelClip adheres to 10 strict operational invariants:
 | `[INV-MEM-07]` | Volatile Clipboard History | Data Security | History is strictly held in memory, capped at 15 items, and never flushed to disk unencrypted. |
 | `[INV-PWA-08]` | Offline PWA Companion | Portability | Companion profile editor runs client-side with zero external web dependencies. |
 | `[INV-MSIX-09]` | Clean Store Packaging | Packaging Safety | Strict exclusion of runtime secrets (`config.json`, `.env`, credentials) via packaging gates. |
-| `[INV-SLA-10]` | 48h Vulnerability SLA | Maintenance | Defined security policy with guaranteed 48-hour response time for vulnerability reports. |
+| `[INV-SLA-10]` | 48h Vulnerability SLA | Maintenance | Defined security policy with targeted 48-hour response time for vulnerability reports. |
 
 ---
 

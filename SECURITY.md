@@ -29,7 +29,7 @@ Please provide:
 - Affected version(s) and Windows environment (e.g. Windows 11 / Windows 10)
 - Assessment of potential impact and proposed remediation (if available)
 
-## Response Commitment & SLA
+## Response Goal & SLA
 
 - **Initial Acknowledgment**: Within **48 hours** (`[INV-SLA-10]`).
 - **Triage & Reproduction**: Within 5 business days.
