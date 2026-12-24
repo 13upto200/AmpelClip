@@ -328,7 +328,7 @@ AmpelClip is an integral component of the `file-bricks` local-first desktop prod
 
 ## <a id="security-policy"></a>Security Policy
 
-Security reports are welcomed and handled under a strict 48-hour SLA (`[INV-SLA-10]`). Please consult [SECURITY.md](SECURITY.md) for full reporting guidelines and verified contact details.
+Security reports are welcomed and handled under a 48-hour SLA (`[INV-SLA-10]`). Please consult [SECURITY.md](SECURITY.md) for full reporting guidelines and verified contact details.
 
 ---
 
