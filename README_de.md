@@ -8,9 +8,7 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
 [![Plattform: Windows](https://img.shields.io/badge/Plattform-Windows-lightgrey.svg)]()
 [![Offline-first](https://img.shields.io/badge/offline--first-ja-brightgreen.svg)]()
-[![Tests: 79 bestanden](https://img.shields.io/badge/tests-79%20bestanden%20%7C%20100%25-brightgreen.svg)]()
 [![Modus: RunAsInvoker](https://img.shields.io/badge/sicherheit-RunAsInvoker-brightgreen.svg)]()
-[![Sicherheits-SLA: 48h](https://img.shields.io/badge/sicherheits--SLA-48h%20Reaktionszeit-blue.svg)](SECURITY.md)
 [![Keine Datenweitergabe](https://img.shields.io/badge/telemetrie-keine%20weitergabe-success.svg)]()
 [![Ökosystem: file-bricks](https://img.shields.io/badge/%C3%96kosystem-file--bricks-blueviolet.svg)](https://github.com/file-bricks)
 [![Dachverband: open-bricks](https://img.shields.io/badge/dachverband-open--bricks-indigo.svg)](https://github.com/open-bricks)
@@ -31,7 +29,7 @@ AmpelClip ist ein lokales Windows-Tool zur Datenschutz-Unterstützung in der Zwi
 | [Einstieg](#einstieg) | [Start Here](README.md#start-here) | Sofort-Startleitfaden / Immediate workflow guide |
 | [Zielgruppen](#zielgruppen) | [Target Personas](README.md#target-personas) | Profile & Einsatzzwecke / User profiles & intent |
 | [Warum AmpelClip](#warum-ampelclip) | [Why AmpelClip](README.md#why-ampelclip) | Kernnutzen & Mehrwert / Core value proposition |
-| [Vergleichsmatrix](#vergleichsmatrix) | [Comparative Matrix](README.md#comparative-matrix) | AmpelClip im Vergleich / AmpelClip vs. alternatives |
+| [Eigenschaften im Überblick](#vergleichsmatrix) | [Eigenschaften im Überblick](README.md#comparative-matrix) | |
 | [Systemarchitektur](#systemarchitektur) | [System Architecture](README.md#system-architecture) | Topologie & Komponentenmodell / Topology & component model |
 | [Ampel-Lebenszyklus](#ampel-lebenszyklus) | [Traffic-Light Lifecycle](README.md#traffic-light-lifecycle) | Sequenzdiagramm / Sequence diagram |
 | [Installation](#installation) | [Installation](README.md#installation) | Python-Voraussetzungen & Setup / Python setup guide |
@@ -100,20 +98,20 @@ AmpelClip ist ein lokales Windows-Tool zur Datenschutz-Unterstützung in der Zwi
 
 ---
 
-## <a id="comparative-matrix"></a><a id="vergleichsmatrix"></a>Vergleichsmatrix: AmpelClip vs. Alternativen
+## <a id="comparative-matrix"></a><a id="vergleichsmatrix"></a>Eigenschaften im Überblick
 
-| Vergleichsdimension | AmpelClip (file-bricks) | Enterprise-DLP (Symantec/Forcepoint) | Passwort-Manager (Bitwarden/1Password) | Browser-Erweiterungen (uBlock/Privacy Badger) | Manuelles Suchen/Ersetzen (Notepad) |
-|---|---|---|---|---|---|
-| **Vollständig lokale Ausführung** (`[INV-LOCAL-01]`) | :white_check_mark: **100% lokal** | :x: Cloud-Telemetrie & Logs | :warning: Cloud-Tresor-Sync | :warning: Nur im Webbrowser | :white_check_mark: Manuell lokal |
-| **Berechtigungsmodell** (`[INV-PERM-02]`) | :white_check_mark: **RunAsInvoker (Benutzer)** | :x: Kernel-Treiber / Admin | :white_check_mark: Standard-Benutzer | :white_check_mark: Browser-Sandbox | :white_check_mark: Standard-Benutzer |
-| **Echtzeit-Zwischenablage-Hook** (`[INV-CLIP-03]`) | :white_check_mark: **OS dataChanged-Signal** | :white_check_mark: Enterprise-Hook | :warning: Zwischenablage-Timer | :x: Kein OS-Hook | :x: Nur manuelle Aktion |
-| **Ampel-Zustandsmodell** (`[INV-MODE-04]`) | :white_check_mark: **Rot / Gelb / Grün** | :x: Nur Blockieren / Erlauben | :x: Feste Zugangsdaten | :x: URL-Filterung | :x: Keine |
-| **Regex & Whitelisting** (`[INV-RULE-05]`) | :white_check_mark: **Single-Pass-Merger** | :warning: Komplexe Admin-Policy | :x: Nur gespeicherte Einträge | :x: Netzwerkfilter | :warning: Manuell fehleranfällig |
-| **System-Tray-Farbstatus** (`[INV-TRAY-06]`) | :white_check_mark: **Dynamisches Farbiccon** | :warning: Versteckter Agent | :white_check_mark: Statisches Icon | :x: Nur Browser-UI | :x: Kein Tray |
-| **PWA-Profil-Austausch** (`[INV-PWA-07]`) | :white_check_mark: **Offline-JSON-Companion** | :x: Nur zentraler Server | :x: Proprietäres Schema | :x: Browser-Erweiterung | :x: Keine |
-| **Store-Packaging-Bereitschaft** (`[INV-MSIX-08]`) | :white_check_mark: **MSIX-Preflight bereit** | :x: Proprietäre MSI-Pakete | :white_check_mark: MSIX / WinGet | :x: Nur Web-Store | :x: Keine |
-| **Open Source & Haftung** (`[INV-LEGAL-09]`) | :white_check_mark: **MIT (§ 521 BGB)** | :x: Teure SaaS-Lizenzen | :warning: Freemium / Dual | :white_check_mark: Open Source | :white_check_mark: Keine |
-| **48h Sicherheits-SLA** (`[INV-SLA-10]`) | :white_check_mark: **Garantierte 48h SLA** | :warning: Support-Ticket | :white_check_mark: Gestaffelte SLA | :warning: Freiwilligenbasis | :x: Keine |
+| Vergleichsdimension | AmpelClip (file-bricks) |
+|---|---|
+| **Vollständig lokale Ausführung** (`[INV-LOCAL-01]`) | :white_check_mark: **100% lokal** |
+| **Berechtigungsmodell** (`[INV-PERM-02]`) | :white_check_mark: **RunAsInvoker (Benutzer)** |
+| **Echtzeit-Zwischenablage-Hook** (`[INV-CLIP-03]`) | :white_check_mark: **OS dataChanged-Signal** |
+| **Ampel-Zustandsmodell** (`[INV-MODE-04]`) | :white_check_mark: **Rot / Gelb / Grün** |
+| **Regex & Whitelisting** (`[INV-RULE-05]`) | :white_check_mark: **Single-Pass-Merger** |
+| **System-Tray-Farbstatus** (`[INV-TRAY-06]`) | :white_check_mark: **Dynamisches Farbiccon** |
+| **PWA-Profil-Austausch** (`[INV-PWA-07]`) | :white_check_mark: **Offline-JSON-Companion** |
+| **Store-Packaging-Bereitschaft** (`[INV-MSIX-08]`) | :white_check_mark: **MSIX-Preflight bereit** |
+| **Open Source & Haftung** (`[INV-LEGAL-09]`) | :white_check_mark: **MIT (§ 521 BGB)** |
+| **48h Sicherheits-SLA** (`[INV-SLA-10]`) | :white_check_mark: **Angestrebte 48h SLA** |
 
 ---
 
@@ -314,7 +312,7 @@ AmpelClip unterliegt 10 verbindlichen Betriebsinvarianten:
 | `[INV-MEM-07]` | Flüchtiger Zwischenablageverlauf | Datensicherheit | Der Verlauf ist auf 15 Einträge begrenzt, liegt rein im RAM und wird nie unverschlüsselt gesichert. |
 | `[INV-PWA-08]` | Offline-PWA-Companion | Portabilität | Der Begleiter-Editor läuft autark im Browser ohne externe Web-Abhängigkeiten. |
 | `[INV-MSIX-09]` | Sauberes Store-Packaging | Paketsicherheit | Ausschluss vertraulicher Laufzeitdaten (`config.json`, `.env`, Tokens) vor der Bündelung. |
-| `[INV-SLA-10]` | 48h Sicherheits-Reaktions-SLA | Projektpflege | Verbindliche Sicherheitsrichtlinie mit Erstreaktion innerhalb von 48 Stunden. |
+| `[INV-SLA-10]` | 48h Sicherheits-Reaktions-SLA | Projektpflege | Sicherheitsrichtlinie mit angestrebter Erstreaktion innerhalb von 48 Stunden. |
 
 ---
 
@@ -333,7 +331,7 @@ AmpelClip ist fester Bestandteil der `file-bricks` Werkzeugfamilie für lokale D
 
 ## <a id="security-policy"></a><a id="sicherheitsrichtlinie"></a>Sicherheitsrichtlinie
 
-Sicherheitsmeldungen werden unter einer garantierten 48-Stunden-Reaktions-SLA (`[INV-SLA-10]`) bearbeitet. Bitte konsultieren Sie [SECURITY.md](SECURITY.md) für Meldevorgaben und Kontaktadressen.
+Sicherheitsmeldungen werden unter einer angestrebten 48-Stunden-Reaktions-SLA (`[INV-SLA-10]`) bearbeitet. Bitte konsultieren Sie [SECURITY.md](SECURITY.md) für Meldevorgaben und Kontaktadressen.
 
 ---
 
