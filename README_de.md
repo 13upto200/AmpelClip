@@ -312,7 +312,7 @@ AmpelClip unterliegt 10 verbindlichen Betriebsinvarianten:
 | `[INV-MEM-07]` | Flüchtiger Zwischenablageverlauf | Datensicherheit | Der Verlauf ist auf 15 Einträge begrenzt, liegt rein im RAM und wird nie unverschlüsselt gesichert. |
 | `[INV-PWA-08]` | Offline-PWA-Companion | Portabilität | Der Begleiter-Editor läuft autark im Browser ohne externe Web-Abhängigkeiten. |
 | `[INV-MSIX-09]` | Sauberes Store-Packaging | Paketsicherheit | Ausschluss vertraulicher Laufzeitdaten (`config.json`, `.env`, Tokens) vor der Bündelung. |
-| `[INV-SLA-10]` | 48h Sicherheits-Reaktions-SLA | Projektpflege | Angestrebte Sicherheitsrichtlinie mit Erstreaktion innerhalb von 48 Stunden. |
+| `[INV-SLA-10]` | 48h Sicherheits-Reaktions-SLA | Projektpflege | Sicherheitsrichtlinie mit angestrebter Erstreaktion innerhalb von 48 Stunden. |
 
 ---
 
